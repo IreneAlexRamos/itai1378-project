@@ -38,7 +38,7 @@ In Drive, right-click **best.pt** itself → **Share** → enter Patricia's conf
 1. Trim dead time and confirm the video is between three and five minutes. Keep the upload, prediction and narrated failure visible.
 2. Upload to YouTube as **Unlisted**, or to Google Drive with **Anyone with the link → Viewer** on the video file. Open the link signed out and play the video.
 3. The finished README and slide 4 include the live demo link; the final PDF is docs/FP_Ramos_Irene_ITAI1378.pdf. Submit that named PDF in Canvas.
-4. Follow Canvas for the section format. Online asynchronous students post a 10-minute recording link in the Canvas comments. On-campus students present live and keep this video ready as backup.
+4. The [narrated slide presentation](https://drive.google.com/file/d/1-RstxfAIr4F4qOzrZ5GCcfMkixa70Zrc/view) is approximately seven minutes. Online asynchronous sections call for a 10-minute presentation recording and a link in Canvas comments; check that duration requirement before submission. On-campus students present live and keep this video ready as backup.
 
 ## Likely questions
 
