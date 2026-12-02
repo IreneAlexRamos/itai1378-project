@@ -1,30 +1,17 @@
-\# AI Usage Log
+# AI usage log - Irene Ramos - ITAI 1378
 
+This is an individual project. Entries distinguish Irene's work from agent checks. ChatGPT/Codex helped with code and writing; Irene chose the topic, tested the original prototype, and is responsible for reviewing and presenting the work.
 
+| Date | Assistance | Human review and saved evidence |
+| --- | --- | --- |
+| 2026-09-14 | ChatGPT helped plan GitHub structure, README, dataset approach, and Blueprint. | Irene selected the veterinary-inspired project and edited the original materials; Blueprint remains in docs/proposal.pdf. |
+| 2026-10-12 | ChatGPT drafted pretrained EfficientNet-B0 inference code and explained image transforms. | Irene ran V1 in Colab with her own dog photograph; this version had no project fine-tuning. |
+| 2026-10-12 | ChatGPT assisted with breed-to-AKC mapping and retaining unsupported-dog and non-dog scores. | Irene inspected dog and cat outputs; V1 remains in prototypes/v1/. |
+| 2026-10-12 | ChatGPT suggested a provisional 50% threshold, missing-file checks, captions, and CSV export. | Irene tested eight selected photographs and saved results; these hand-picked cases are not held-out accuracy. |
+| 2026-10-12 | ChatGPT supplied warm-up and timing code and drafted source and limitation notes. | Irene ran five warm-ups and 30 CPU model-forward passes averaging 0.0991 s; upload and preprocessing excluded. |
+| 2026-10-13 | ChatGPT/Codex addressed professor feedback and prepared Stanford Dogs label review, split, training, and comparison workflow. | Original proposal and V1 history preserved; preparatory code alone did not establish V2 performance. |
+| 2026-10-13 | AI-assisted workflow supported V2 training and saved-run evaluation. | v2_run04 report, 1,050-row prediction CSV, learning curves, and matrix document 90.19% V2 top-1 and 97.14% V1 top-1 on the same project test images. |
+| 2026-11-25 | ChatGPT/Codex audited results, drafted inference and speaking guides, and rendered the 12-slide V2 deck. | Agent QA checked hashes and reproduced Sporting and Uncertain on CPU using the private checkpoint and original images. Irene's Colab rehearsal and recording remain pending. |
+| 2026-12-02 | ChatGPT/Codex reviewed repository evidence, slide content, documentation, and handoff. | Local workflow tests passed and saved metrics were rechecked. The checkpoint remains private; recording and Canvas submission are pending. |
 
-| Date | Tool / Model Used | Task / Prompt Description | Human Review / Edits Made |
-
-| :--- | :--- | :--- | :--- |
-
-| 2026-09-14 | ChatGPT | Assisted with Git/GitHub setup, repository structure, README formatting, technical approach, data acquisition plan, and documentation for the Gnasher Group project. | Reviewed the generated content, selected the project approach, verified project requirements, and edited the README before committing changes. |
-| 2026-10-12 | ChatGPT | Generated a starter notebook using pretrained EfficientNet-B0 and explained preprocessing and prediction. | Ran the notebook in Colab and tested my own dog photograph. |
-| 2026-10-12 | ChatGPT | Helped create breed-to-AKC-group mapping while preserving unsupported-dog and non-dog scores. | Ran the mapping cell and inspected its outputs on dog and cat photographs. |
-| 2026-10-12 | ChatGPT | Helped add a provisional 50% threshold for returning an uncertain result. | Tested the threshold and observed uncertain results for my cat and a husky. |
-| 2026-10-12 | ChatGPT | Suggested a missing-file check and filename-based image captions. | Updated the image-loading cell and corrected photograph paths and captions. |
-| 2026-10-12 | ChatGPT | Helped add a results table and CSV export. | Tested eight photographs and saved the CSV containing their expected groups and final decisions. |
-| 2026-10-12 | ChatGPT | Provided a model-speed benchmark with warm-up runs. | Ran five warm-up passes and 30 measured passes; recorded an average of 0.0991 seconds on CPU. |
-| 2026-10-12 | ChatGPT | Reviewed the saved notebook and suggested documentation corrections. | Updated the introduction, dependencies, input instructions, and reflection heading; removed the obsolete four-breed cell. |
-| 2026-10-12 | ChatGPT | Drafted results limitations and photograph-source documentation. | Added the explanations and sources to the notebook using the recorded results and photograph links. |
-| 2026-10-13 | ChatGPT / Codex | Addressed Professor McManus’s feedback: restored the original Blueprint with milestones and risks; added the Stanford Dogs link and Make It Yours labeling procedure; exported existing ImageNet mapping assignments; added top-two candidates for uncertain predictions. | Based on the professor feedback Irene supplied and the repository’s original proposal. Prior saved results retained. Student review of the mapping export and revised notebook remains pending; no Stanford Dogs training or new accuracy evaluation was performed. |
-| 2026-10-13 | ChatGPT / Codex | At Irene’s request, preserved Version 1 and prepared a separate Stanford Dogs training/evaluation workflow, student label-review table generator, split safeguards, transfer-learning stages, paired baseline evaluation, and progression documentation. | Irene chose to demonstrate progression. Offline split/review and metric checks were run on synthetic fixtures, and Python syntax was checked. Student label review, real dataset download, GPU training, and final metrics remain pending. No V2 results were invented. |
-
-
-The entries for starter code, group mapping, provisional threshold, image handling, results export, speed benchmark, notebook documentation, feedback changes, and the V2 workflow provide a nine-entry path through the full log.
-
-### Confirmed follow-up
-
-| Date | Tool | Activity | Evidence and human review |
-| --- | --- | --- | --- |
-| 2026-11-25 | ChatGPT / Codex | Located the saved Drive run, checked paired test counts, drafted inference and submission materials, and exported existing evidence. | The original notebooks and historical entries were retained. This follow-up records agent activity. Student rehearsal and review are still pending. |
-
-| 2026-11-25 | ChatGPT / Codex | Rendered the 12-slide deck, corrected the chart using the saved learning curves, and tested the inference notebook code against two original benchmark photos. | Agent QA verified checkpoint and image hashes and reproduced Sporting and Uncertain on CPU. Student Colab rehearsal and recording are pending. |
+Model output scores are not calibrated probabilities of correctness. V2 GPU timing measures only the model forward pass.
