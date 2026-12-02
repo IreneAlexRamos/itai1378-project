@@ -49,6 +49,6 @@ V1 used unmodified ImageNet scores mapped from breeds to groups as a working bas
 ## Presentation
 
 - [Narrated slide presentation (approximately 7 minutes)](https://drive.google.com/file/d/1-RstxfAIr4F4qOzrZ5GCcfMkixa70Zrc/view) — separate from the 3:39 live system demo. The assignment calls for a 10-minute presentation for online asynchronous sections.\n
-- [Final 12-slide PDF](docs/FP_Ramos_Irene_ITAI1378.pdf)
-- [Editable PowerPoint](docs/FP_Ramos_Irene_ITAI1378.pptx)
+- [Final 12-slide PDF supplied by Irene for Canvas](docs/FP_Ramos_Irene_ITAI1378.pdf)
+- [Editable PowerPoint (earlier separately edited version; PDF above is the submission copy)](docs/FP_Ramos_Irene_ITAI1378.pptx)
 - [Ten-minute speaking script](docs/presentation-script.md)
