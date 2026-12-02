@@ -1,6 +1,6 @@
-# Record the Gnasher Group demo
+# Gnasher Group demo: completed recording and reproduction guide
 
-## Set up before recording
+[Watch Irene's final narrated demonstration (3:39, recorded December 2, 2026)](https://drive.google.com/file/d/1uvPSsSBXHVt16BdtcpJZZ5wPZEB4tkhF/view?usp=drive_link). The recording shows a Pug correctly returned as Toy (99.7%) and a Pekingese returned as Uncertain (Working 34.2%, Toy 33.7%). These are illustrative live results, separate from the 1,050-image formal test.\n\nThe following is the original recording/reproduction guide.\n\n## Set up before recording
 
 1. Download only `best.pt` from **My Drive → GnasherGroup → experiments → v2_run04**. Keep it outside the public repository.
 2. In the [Stanford Dogs archive](https://vision.stanford.edu/aditya86/ImageNetDogs/images.tar), extract these exact files. Keep them local.
@@ -37,7 +37,7 @@ In Drive, right-click **best.pt** itself → **Share** → enter Patricia's conf
 
 1. Trim dead time and confirm the video is between three and five minutes. Keep the upload, prediction and narrated failure visible.
 2. Upload to YouTube as **Unlisted**, or to Google Drive with **Anyone with the link → Viewer** on the video file. Open the link signed out and play the video.
-3. Replace the pending demo line in the root README with the actual clickable URL. Add the same live link to slide 4 in the editable PowerPoint. Re-export the PDF and replace docs/presentation.pdf with that export. Submit the named PDF in Canvas.
+3. The finished README and slide 4 include the live demo link; the final PDF is docs/FP_Ramos_Irene_ITAI1378.pdf. Submit that named PDF in Canvas.
 4. Follow Canvas for the section format. Online asynchronous students post a 10-minute recording link in the Canvas comments. On-campus students present live and keep this video ready as backup.
 
 ## Likely questions

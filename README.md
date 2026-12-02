@@ -10,7 +10,7 @@ Gnasher Group predicts an AKC group or returns Uncertain from a single dog photo
 
 Open the [inference-only notebook](notebooks/Gnasher_Group_Inference.ipynb) in [Colab](https://colab.research.google.com/github/IreneAlexRamos/itai1378-project/blob/main/notebooks/Gnasher_Group_Inference.ipynb). Upload the original v2_run04 `best.pt` from your private Drive or point the notebook to your Drive copy. The owner or a specifically authorized viewer must be signed in. The threshold ships in the repository and the notebook checks the checkpoint SHA-256 before loading. Then upload one dog photo. A previous CPU check with the verified checkpoint reproduced the two benchmark examples in the recording guide; this audit did not rerun model inference. Course reviewers can inspect the saved [training notebook](notebooks/Gnasher_Group_Training.ipynb) and use the [V1 backup](prototypes/v1/README.md). See the [recording guide](docs/demo-recording.md).
 
-**Narrated 3–5 minute demo** · [Watch the final demonstration (3:39)](https://drive.google.com/file/d/1uvPSsSBXHVt16BdtcpJZZ5wPZEB4tkhF/view?usp=drive_link). Recorded December 2, 2026. Signed-out playback has not been independently verified.
+**Narrated 3–5 minute demo** · [Watch the final demonstration (3:39)](https://drive.google.com/file/d/1uvPSsSBXHVt16BdtcpJZZ5wPZEB4tkhF/view?usp=drive_link). Recorded December 2, 2026. Confirm signed-out playback before Canvas submission.
 
 ### Live demonstration results
 
@@ -48,6 +48,6 @@ V1 used unmodified ImageNet scores mapped from breeds to groups as a working bas
 
 ## Presentation
 
-- [Final 12-slide PDF](docs/presentation.pdf)
+- [Final 12-slide PDF](docs/FP_Ramos_Irene_ITAI1378.pdf)
 - [Editable PowerPoint](docs/FP_Ramos_Irene_ITAI1378.pptx)
 - [Ten-minute speaking script](docs/presentation-script.md)
