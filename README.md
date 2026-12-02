@@ -10,7 +10,16 @@ Gnasher Group predicts an AKC group or returns Uncertain from a single dog photo
 
 Open the [inference-only notebook](notebooks/Gnasher_Group_Inference.ipynb) in [Colab](https://colab.research.google.com/github/IreneAlexRamos/itai1378-project/blob/main/notebooks/Gnasher_Group_Inference.ipynb). Upload the original v2_run04 `best.pt` from your private Drive or point the notebook to your Drive copy. The owner or a specifically authorized viewer must be signed in. The threshold ships in the repository and the notebook checks the checkpoint SHA-256 before loading. Then upload one dog photo. A previous CPU check with the verified checkpoint reproduced the two benchmark examples in the recording guide; this audit did not rerun model inference. Course reviewers can inspect the saved [training notebook](notebooks/Gnasher_Group_Training.ipynb) and use the [V1 backup](prototypes/v1/README.md). See the [recording guide](docs/demo-recording.md).
 
-**Narrated 3–5 minute demo** · Pending recording and signed-out access check. Add the live URL here and to the final slides.
+**Narrated 3–5 minute demo** · [Watch the final demonstration (3:39)](https://drive.google.com/file/d/1uvPSsSBXHVt16BdtcpJZZ5wPZEB4tkhF/view?usp=drive_link). Recorded December 2, 2026. Signed-out playback has not been independently verified.
+
+### Live demonstration results
+
+| Test photo | Expected AKC group | Leading scores | Final decision |
+|---|---|---|---|
+| Pug | Toy | Toy 99.7%; Non-Sporting 0.2% | Toy (correct) |
+| Pekingese | Toy | Working 34.2%; Toy 33.7% | Uncertain (below 50% threshold) |
+
+These two illustrative CPU inference tests are separate from the held-out benchmark.
 
 ## Data and engineering
 
